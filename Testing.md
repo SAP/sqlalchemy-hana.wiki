@@ -10,7 +10,7 @@ The tests requires the ```pytest``` and ```mock``` packages which are easily ins
 pip install pytest mock
 ```
 
-Inside of the git repository you can run the pure backend tests which means pytest selects only tests related to the database connection handling and SQL statement generation. The test suite requires already existing schemas named ``TEST_SCHEMA`` and ``TEST_SCHEMA2``.
+Inside of the git repository you can run the pure backend tests which means pytest selects only tests related to the database connection handling and SQL statement generation. The test suite requires already existing schema named ``TEST_SCHEMA``.
 
 To run the tests against a HANA instance just specify the dburi with the HANA dialect and select the sqlalchemy_hana requirements to avoid testing against unsupported database features.
 
